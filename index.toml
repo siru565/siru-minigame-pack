@@ -1,1 +1,10 @@
 hash-format = "sha256"
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "45a85c36014971442f1c9b324bb84a7242a771dbd306039866644a10ee58e34d"
+metafile = true
+
+[[files]]
+file = "mods/siru-platform.jar"
+hash = "1fb90db28ea05bf5cebb7c1c624b64a8570311408999b659a2f3d0528f984155"
