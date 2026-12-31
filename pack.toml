@@ -1,12 +1,12 @@
 name = "Siru Minigame"
 author = "siru565"
-version = "1.0.0"
+version = "1.0.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8e8a47a994a320204211fbd03b7157d74daeacbdb0741ca2ed5af4cec17b7093"
+hash = "ff8e2290638f0b0f4a6321dd944f38e1f4cd1aa568b81d6b34231b8214867782"
 
 [versions]
 fabric = "0.20.1"
