@@ -8,3 +8,8 @@ metafile = true
 [[files]]
 file = "mods/siru-platform.jar"
 hash = "c67752b0f42f1f3901efcce4b40fc5b779b8e362a5d2a6515ea63f42e9fa8105"
+
+[[files]]
+file = "mods/smoothplayeranimations.pw.toml"
+hash = "824d2c2e4a6a64c3872df1127d50368c2da7a272c54f6b635d3b524c1ff2711b"
+metafile = true
